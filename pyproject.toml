@@ -1,9 +1,9 @@
 [project]
-name = "mcp-gsuite"
+name = "iflow-mcp_markuspfundstein-mcp-gsuite"
 version = "0.4.1"
 description = "MCP Server to connect to Google G-Suite"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 dependencies = [
  "beautifulsoup4>=4.12.3",
  "google-api-python-client>=2.154.0",
@@ -28,4 +28,7 @@ dev = [
 ]
 
 [project.scripts]
-mcp-gsuite = "mcp_gsuite:main"
+iflow-mcp_markuspfundstein-mcp-gsuite = "mcp_gsuite:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mcp_gsuite"]
